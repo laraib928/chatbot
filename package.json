@@ -1,0 +1,19 @@
+{
+  "name": "chat-widget-embed",
+  "version": "1.0.0",
+  "description": "Lead AI Chat widget embed service for leads4less.io",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required - static files only'",
+    "start": "echo 'Static site - no server required'"
+  },
+  "keywords": [
+    "chatbot",
+    "widget",
+    "embed",
+    "leads4less",
+    "customer-support"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}
