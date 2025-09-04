@@ -9,7 +9,7 @@
         apiUrl: 'https://1db24.lead-ai-chatbot-a801.c66.me',
         primaryColor: '#6366f1',
         position: 'bottom-right', 
-        widgetUrl: 'https://updated-chatbot-mauve.vercel.app/chat-widget-embed.html'
+        widgetUrl: 'https://chatbot-mauve.vercel.app/chat-widget-embed.html'
     };
 
     // Create iframe element
